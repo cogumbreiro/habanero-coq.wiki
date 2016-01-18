@@ -1,4 +1,6 @@
-# Abstract
+# Formalization of Phase Ordering
+
+## Abstract
 
   Phasers pose as an interesting synchronization mechanism that
   generalizes many collective synchronization patterns seen in
@@ -14,5 +16,6 @@
 
 # Resources
 
-* [Generated documentation](http://cogumbreiro.github.io/hj-coq/places16/coqdoc/toc.html)
+* [Browse documentation](http://cogumbreiro.github.io/hj-coq/places16/coqdoc/toc.html)
 * [Download source-code (zip)](https://github.com/cogumbreiro/hj-coq/archive/places16.zip)
+* [Browse source-tree](https://github.com/cogumbreiro/hj-coq/tree/places16)
