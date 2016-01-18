@@ -12,6 +12,7 @@
   Our formalization and proofs are fully mechanized using the Coq
   proof assistant, and are available online.
 
-# Documentation
+# Resources
 
-[Generated documentation](http://cogumbreiro.github.io/hj-coq/places16/coqdoc/toc.html)
+* [Generated documentation](http://cogumbreiro.github.io/hj-coq/places16/coqdoc/toc.html)
+* [Download source-code (zip)](https://github.com/cogumbreiro/hj-coq/archive/places16.zip)
